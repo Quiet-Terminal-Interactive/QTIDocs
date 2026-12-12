@@ -1,0 +1,8 @@
+subdomain: quade
+title: QUADE Modding Docs
+repo: github.com/quiet-terminal-interactive/quade-docs
+branch: main
+path: qtidocs/
+contact: hello@quietterminal.co.uk
+maintainers:
+  - KohanMathers
