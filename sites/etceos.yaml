@@ -1,0 +1,8 @@
+subdomain: etceos
+title: etceos Docs
+repo: github.com/KohanMathers/etceos
+branch: main
+path: qtidocs/
+contact: kmathers@kmathers.co.uk
+maintainers:
+  - KohanMathers
